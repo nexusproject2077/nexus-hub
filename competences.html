@@ -1,9 +1,18 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>NEXUS HUB | CompÃ©tences</title>
+<title>NEXUS HUB | Compétences</title>
+<meta name="description" content="Comp&#233;tences de Meric Koken - d&#233;veloppement web, design, communication et outils digitaux.">
+<meta name="theme-color" content="#080809">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NEXUS HUB">
+<meta property="og:title" content="NEXUS HUB | Comp&#233;tences">
+<meta property="og:description" content="Comp&#233;tences de Meric Koken - d&#233;veloppement web, design, communication et outils digitaux.">
+<meta property="og:url" content="https://nexus-hubs.web.app/competences.html">
+<meta property="og:image" content="https://nexus-hubs.web.app/favicon.png">
+<meta name="twitter:card" content="summary">
 <link href="./manifest.json" rel="manifest"/>
 <meta content="yes" name="apple-mobile-web-app-capable"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
@@ -12,7 +21,7 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
 <link href="nexus-base.css" rel="stylesheet"/>
 <style>
-  /* â”€â”€ Progress bar â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+  /* ── Progress bar ───────────────────────── */
   .skill-bar-wrap {
     height: 3px;
     background: #1a1a1a;
@@ -27,7 +36,7 @@
     transition: width 1s cubic-bezier(.4,0,.2,1);
   }
 
-  /* â”€â”€ Skill row â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+  /* ── Skill row ──────────────────────────── */
   .skill-row {
     border: 1px solid var(--border);
     background: rgba(10,10,12,.85);
@@ -45,7 +54,7 @@
   }
   .skill-icon-sm { transition: color .2s, filter .2s; }
 
-  /* â”€â”€ Soft skill pill â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+  /* ── Soft skill pill ────────────────────── */
   .soft-pill {
     border: 1px solid var(--border);
     background: rgba(10,10,12,.85);
@@ -60,7 +69,7 @@
     transform: translateY(-2px);
   }
 
-  /* â”€â”€ Section divider â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+  /* ── Section divider ────────────────────── */
   .sec-label {
     display: flex; align-items: center; gap: .75rem;
     font-family: 'Share Tech Mono', monospace;
@@ -69,7 +78,7 @@
   }
   .sec-label::after { content: ''; flex: 1; height: 1px; background: #1a1a1c; }
 
-  /* â”€â”€ Level badge â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
+  /* ── Level badge ────────────────────────── */
   .lvl-expert      { color: #a5b4fc; }
   .lvl-avance      { color: #86efac; }
   .lvl-intermediaire { color: #fcd34d; }
@@ -90,7 +99,7 @@
 
   <!-- Header -->
   <header class="nh-header fade-up d1">
-  <a class="nh-brand" href="index.html" aria-label="Nexus Hub â€” accueil">
+  <a class="nh-brand" href="index.html" aria-label="Nexus Hub — accueil">
     <svg class="jeran-logo" viewBox="0 0 64 64" aria-hidden="true"><path class="j1" d="M 33 11 L 16 27 L 33 43"/><path class="j2" d="M 35 25 L 51 41 L 35 57"/></svg>
     <span>NEXUS <span class="nh-muted">HUB</span></span>
   </a>
@@ -105,16 +114,16 @@
 
     <!-- Page header -->
     <section class="space-y-2 fade-up d2">
-      <p class="mono text-[10px] uppercase tracking-widest text-zinc-600">RÃ©pertoire 02</p>
-      <h2 class="text-3xl md:text-4xl font-bold tracking-tight">CompÃ©tences</h2>
-      <p class="text-zinc-500 text-sm font-light">Matrice des langages et protocoles maÃ®trisÃ©s.</p>
+      <p class="mono text-[10px] uppercase tracking-widest text-zinc-600">Répertoire 02</p>
+      <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Compétences</h2>
+      <p class="text-zinc-500 text-sm font-light">Matrice des langages et protocoles maîtrisés.</p>
     </section>
 
     <!-- Tech Skills -->
     <section class="space-y-5 fade-up d3">
       <div class="sec-label">
         <i class="fas fa-code text-[10px]"></i>
-        CompÃ©tences techniques
+        Compétences techniques
       </div>
 
       <div class="space-y-3" id="tech-skills">
@@ -154,7 +163,7 @@
               <span class="text-sm font-medium">JavaScript</span>
             </div>
             <div class="flex items-center gap-3">
-              <span class="mono text-[10px] lvl-avance">AvancÃ©</span>
+              <span class="mono text-[10px] lvl-avance">Avancé</span>
               <span class="mono text-[10px] text-zinc-600" data-pct>85%</span>
             </div>
           </div>
@@ -168,7 +177,7 @@
               <span class="text-sm font-medium">PHP</span>
             </div>
             <div class="flex items-center gap-3">
-              <span class="mono text-[10px] lvl-intermediaire">IntermÃ©diaire</span>
+              <span class="mono text-[10px] lvl-intermediaire">Intermédiaire</span>
               <span class="mono text-[10px] text-zinc-600" data-pct>65%</span>
             </div>
           </div>
@@ -182,7 +191,7 @@
               <span class="text-sm font-medium">Python</span>
             </div>
             <div class="flex items-center gap-3">
-              <span class="mono text-[10px] lvl-intermediaire">IntermÃ©diaire</span>
+              <span class="mono text-[10px] lvl-intermediaire">Intermédiaire</span>
               <span class="mono text-[10px] text-zinc-600" data-pct>62%</span>
             </div>
           </div>
@@ -196,7 +205,7 @@
               <span class="text-sm font-medium">Git</span>
             </div>
             <div class="flex items-center gap-3">
-              <span class="mono text-[10px] lvl-intermediaire">IntermÃ©diaire</span>
+              <span class="mono text-[10px] lvl-intermediaire">Intermédiaire</span>
               <span class="mono text-[10px] text-zinc-600" data-pct>70%</span>
             </div>
           </div>
@@ -252,7 +261,7 @@
     <section class="space-y-5 fade-up d5">
       <div class="sec-label">
         <i class="fas fa-user text-[10px]"></i>
-        CompÃ©tences humaines
+        Compétences humaines
       </div>
       <div class="flex flex-wrap gap-3">
         <div class="soft-pill">
@@ -261,11 +270,11 @@
         </div>
         <div class="soft-pill">
           <i class="fas fa-lightbulb text-zinc-600 text-sm"></i>
-          <span class="text-sm text-zinc-300">RÃ©solution de problÃ¨mes</span>
+          <span class="text-sm text-zinc-300">Résolution de problèmes</span>
         </div>
         <div class="soft-pill">
           <i class="fas fa-handshake text-zinc-600 text-sm"></i>
-          <span class="text-sm text-zinc-300">Travail d'Ã©quipe</span>
+          <span class="text-sm text-zinc-300">Travail d'équipe</span>
         </div>
         <div class="soft-pill">
           <i class="fas fa-bolt text-zinc-600 text-sm"></i>
@@ -285,20 +294,20 @@
     <!-- Back -->
     <div class="fade-up d6">
       <a href="archive.html" class="back-link">
-        <i class="fas fa-arrow-left text-[10px]"></i> Retour Ã  l'archive
+        <i class="fas fa-arrow-left text-[10px]"></i> Retour à l'archive
       </a>
     </div>
 
   </main>
 
-  <footer class="nh-footer"><p>NEXUS HUB â€” <span class="current-year">2026</span></p><nav aria-label="Liens essentiels"><a href="index.html">Accueil</a><a href="archive.html">Archive</a><a href="blog.html">Blog</a><a href="https://www.instagram.com/merickn/" target="_blank" rel="noopener noreferrer">@merickn</a></nav></footer>
+  <footer class="nh-footer"><p>NEXUS HUB — <span class="current-year">2026</span></p><nav aria-label="Liens essentiels"><a href="index.html">Accueil</a><a href="archive.html">Archive</a><a href="blog.html">Blog</a><a href="https://www.instagram.com/merickn/" target="_blank" rel="noopener noreferrer">@merickn</a></nav></footer>
 
 </div>
 
 <script src="i18n.js?v=1"></script>
 <script src="nexus-shared.js"></script>
 <script>
-// â”€â”€ Animate bars on scroll (IntersectionObserver) â”€â”€
+// ── Animate bars on scroll (IntersectionObserver) ──
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -315,5 +324,3 @@ document.querySelectorAll('.skill-row').forEach(row => observer.observe(row));
 <script src="inner.js?v=1"></script>
 </body>
 </html>
-
-

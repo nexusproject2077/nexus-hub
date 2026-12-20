@@ -1,4 +1,4 @@
-﻿const CACHE = 'nexus-v14';
+const CACHE = 'nexus-v14';
 const ASSETS = [
   './',
   './index.html',
@@ -40,7 +40,7 @@ self.addEventListener('activate', e => {
 
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
-  // Laisser passer les requÃªtes externes (CDN, APIs tierces)
+  // Laisser passer les requêtes externes (CDN, APIs tierces)
   if (!e.request.url.startsWith(self.location.origin)) return;
 
   // Les images changent rarement (et le favicon est lourd) -> CACHE-FIRST.
@@ -63,7 +63,7 @@ self.addEventListener('fetch', e => {
   }
 
   // Tout le reste (HTML, JS, CSS, JSON, /api) -> NETWORK-FIRST :
-  // on affiche TOUJOURS la derniÃ¨re version quand on est en ligne ;
+  // on affiche TOUJOURS la dernière version quand on est en ligne ;
   // le cache ne sert que de secours hors ligne. Fini le Ctrl+F5.
   e.respondWith(
     fetch(e.request)
@@ -75,5 +75,3 @@ self.addEventListener('fetch', e => {
       .catch(() => caches.match(e.request))
   );
 });
-
-
