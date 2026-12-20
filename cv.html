@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8"/>
@@ -12,7 +12,7 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
 <link href="nexus-base.css" rel="stylesheet"/>
 <style>
-  /* ── Timeline ────────────────────────────── */
+  /* â”€â”€ Timeline â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
   .timeline { position: relative; padding-left: 1.5rem; }
   .timeline::before {
     content: ''; position: absolute;
@@ -34,7 +34,7 @@
     background: rgba(99,102,241,.3);
   }
 
-  /* ── Section divider ─────────────────────── */
+  /* â”€â”€ Section divider â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
   .sec-label {
     display: flex; align-items: center; gap: .75rem;
     font-family: 'Share Tech Mono', monospace;
@@ -43,7 +43,7 @@
   }
   .sec-label::after { content: ''; flex: 1; height: 1px; background: #1a1a1c; }
 
-  /* ── Download / Print buttons ────────────── */
+  /* â”€â”€ Download / Print buttons â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
   .btn-outline {
     display: inline-flex; align-items: center; gap: .5rem;
     border: 1px solid #2a2a2a; border-radius: .375rem;
@@ -56,7 +56,7 @@
   }
   .btn-outline:hover { border-color: #555; color: #fff; }
 
-  /* ── Skill tag ──────────────────────────── */
+  /* â”€â”€ Skill tag â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
   .cv-tag {
     font-family: 'Share Tech Mono', monospace;
     font-size: .6rem; letter-spacing: .08em;
@@ -65,7 +65,7 @@
     background: rgba(255,255,255,.02);
   }
 
-  /* ── Print styles ───────────────────────── */
+  /* â”€â”€ Print styles â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
   @media print {
     canvas, #spotlight, .scanlines, .c-dot, .c-ring,
     header .insta-pill, .ticker-wrap, #scroll-top,
@@ -95,7 +95,7 @@
 
   <!-- Header -->
   <header class="nh-header fade-up d1">
-  <a class="nh-brand" href="index.html" aria-label="Nexus Hub — accueil">
+  <a class="nh-brand" href="index.html" aria-label="Nexus Hub â€” accueil">
     <svg class="jeran-logo" viewBox="0 0 64 64" aria-hidden="true"><path class="j1" d="M 33 11 L 16 27 L 33 43"/><path class="j2" d="M 35 25 L 51 41 L 35 57"/></svg>
     <span>NEXUS <span class="nh-muted">HUB</span></span>
   </a>
@@ -111,9 +111,9 @@
     <!-- Identity block -->
     <section class="flex flex-col md:flex-row md:items-center justify-between gap-6 fade-up d2">
       <div class="space-y-1">
-        <p class="mono text-[10px] uppercase tracking-widest text-zinc-600">Répertoire 03</p>
+        <p class="mono text-[10px] uppercase tracking-widest text-zinc-600">RÃ©pertoire 03</p>
         <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Meric Koken</h2>
-        <p class="text-zinc-500 text-sm font-light">Développeur Web Full-Stack · Chef de projet</p>
+        <p class="text-zinc-500 text-sm font-light">DÃ©veloppeur Web Full-Stack Â· Chef de projet</p>
         <div class="flex flex-wrap gap-3 pt-2 text-[10px] mono text-zinc-600">
           <span><i class="fas fa-map-marker-alt mr-1"></i>Troyes, France</span>
           <span><i class="fab fa-instagram mr-1"></i>@merickn</span>
@@ -122,7 +122,7 @@
       <!-- Action buttons -->
       <div class="flex gap-3 flex-wrap">
         <a href="votre_cv.pdf" target="_blank" class="btn-outline" download>
-          <i class="fas fa-download text-[10px]"></i> Télécharger CV
+          <i class="fas fa-download text-[10px]"></i> TÃ©lÃ©charger CV
         </a>
         <button class="btn-outline" onclick="window.print()">
           <i class="fas fa-print text-[10px]"></i> Imprimer
@@ -142,10 +142,10 @@
           <div class="tl-dot"></div>
           <div class="flex items-start justify-between gap-4">
             <div>
-              <h3 class="text-sm font-semibold">BUT MMI — Métiers du Multimédia et de l'Internet</h3>
-              <p class="text-zinc-500 text-[11px] mt-0.5">IUT de Troyes · 2024 – 2027</p>
+              <h3 class="text-sm font-semibold">BUT MMI â€” MÃ©tiers du MultimÃ©dia et de l'Internet</h3>
+              <p class="text-zinc-500 text-[11px] mt-0.5">IUT de Troyes Â· 2024 â€“ 2027</p>
               <p class="text-zinc-600 text-[11px] mt-2 leading-relaxed max-w-md">
-                Développement web, UX/UI, gestion de projet, audiovisuel. Chef de projet SAE 105-106 (équipe de 4 — diagrammes Gantt, gestion des risques).
+                DÃ©veloppement web, UX/UI, gestion de projet, audiovisuel. Chef de projet SAE 105-106 (Ã©quipe de 4 â€” diagrammes Gantt, gestion des risques).
               </p>
             </div>
             <span class="mono text-[9px] text-zinc-700 shrink-0">En cours</span>
@@ -156,7 +156,7 @@
           <div class="tl-dot"></div>
           <div class="flex items-start justify-between gap-4">
             <div>
-              <h3 class="text-sm font-semibold">Baccalauréat</h3>
+              <h3 class="text-sm font-semibold">BaccalaurÃ©at</h3>
               <p class="text-zinc-500 text-[11px] mt-0.5">2024</p>
             </div>
             <span class="mono text-[9px] text-zinc-700 shrink-0">Obtenu</span>
@@ -166,10 +166,10 @@
         <div class="tl-item">
           <div class="tl-dot"></div>
           <div>
-            <h3 class="text-sm font-semibold">Autodidacte — Développement web</h3>
-            <p class="text-zinc-500 text-[11px] mt-0.5">2020 – présent · 6 ans</p>
+            <h3 class="text-sm font-semibold">Autodidacte â€” DÃ©veloppement web</h3>
+            <p class="text-zinc-500 text-[11px] mt-0.5">2020 â€“ prÃ©sent Â· 6 ans</p>
             <p class="text-zinc-600 text-[11px] mt-2 leading-relaxed max-w-md">
-              HTML, CSS, JS, PHP, MySQL, MongoDB, Python — apprentissage en continu sur projets personnels.
+              HTML, CSS, JS, PHP, MySQL, MongoDB, Python â€” apprentissage en continu sur projets personnels.
             </p>
           </div>
         </div>
@@ -191,7 +191,7 @@
             <span class="mono text-[9px] text-emerald-600">Live</span>
           </div>
           <p class="text-zinc-500 text-[11px] leading-relaxed mb-3">
-            Réseau social complet — authentification, messagerie temps réel, commentaires, gamification. Optimisé mobile & desktop.
+            RÃ©seau social complet â€” authentification, messagerie temps rÃ©el, commentaires, gamification. OptimisÃ© mobile & desktop.
           </p>
           <div class="flex flex-wrap gap-1.5">
             <span class="cv-tag">PHP</span><span class="cv-tag">MySQL</span>
@@ -205,7 +205,7 @@
             <span class="mono text-[9px] text-emerald-600">Live</span>
           </div>
           <p class="text-zinc-500 text-[11px] leading-relaxed mb-3">
-            Assistant IA intégré à l'écosystème Nexus. Interface conversationnelle et réponses contextuelles.
+            Assistant IA intÃ©grÃ© Ã  l'Ã©cosystÃ¨me Nexus. Interface conversationnelle et rÃ©ponses contextuelles.
           </p>
           <div class="flex flex-wrap gap-1.5">
             <span class="cv-tag">JavaScript</span><span class="cv-tag">AI API</span>
@@ -218,7 +218,7 @@
             <span class="mono text-[9px] text-emerald-600">Live</span>
           </div>
           <p class="text-zinc-500 text-[11px] leading-relaxed mb-3">
-            Calculatrice & convertisseur de précision avec historique des calculs et raccourcis clavier.
+            Calculatrice & convertisseur de prÃ©cision avec historique des calculs et raccourcis clavier.
           </p>
           <div class="flex flex-wrap gap-1.5">
             <span class="cv-tag">HTML/CSS</span><span class="cv-tag">JavaScript</span>
@@ -231,7 +231,7 @@
       </a>
     </section>
 
-    <!-- Compétences résumé -->
+    <!-- CompÃ©tences rÃ©sumÃ© -->
     <section class="space-y-4 fade-up d5">
       <div class="sec-label">
         <i class="fas fa-layer-group text-[10px]"></i>
@@ -245,20 +245,20 @@
         <span class="cv-tag">Docker</span><span class="cv-tag">Tailwind CSS</span>
       </div>
       <a href="competences.html" class="back-link mt-2 inline-flex">
-        Voir le détail des compétences <i class="fas fa-arrow-right text-[10px]"></i>
+        Voir le dÃ©tail des compÃ©tences <i class="fas fa-arrow-right text-[10px]"></i>
       </a>
     </section>
 
     <!-- Back -->
     <div class="fade-up d6">
       <a href="archive.html" class="back-link">
-        <i class="fas fa-arrow-left text-[10px]"></i> Retour à l'archive
+        <i class="fas fa-arrow-left text-[10px]"></i> Retour Ã  l'archive
       </a>
     </div>
 
   </main>
 
-  <footer class="nh-footer"><p>NEXUS HUB — <span class="current-year">2026</span></p><nav aria-label="Liens essentiels"><a href="index.html">Accueil</a><a href="archive.html">Archive</a><a href="blog.html">Blog</a><a href="https://www.instagram.com/merickn/" target="_blank" rel="noopener noreferrer">@merickn</a></nav></footer>
+  <footer class="nh-footer"><p>NEXUS HUB â€” <span class="current-year">2026</span></p><nav aria-label="Liens essentiels"><a href="index.html">Accueil</a><a href="archive.html">Archive</a><a href="blog.html">Blog</a><a href="https://www.instagram.com/merickn/" target="_blank" rel="noopener noreferrer">@merickn</a></nav></footer>
 
 </div>
 
@@ -267,3 +267,4 @@
 <script src="inner.js?v=1"></script>
 </body>
 </html>
+
